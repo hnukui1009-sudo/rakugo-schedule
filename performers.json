@@ -1,8 +1,8 @@
 {
   "sourceName": "落語協会",
   "sourceURL": "https://www.rakugo-kyokai.jp/members",
-  "fetchedAt": "2026-11-28T03:24:52+00:00",
-  "count": 307,
+  "fetchedAt": "2026-11-29T02:25:15+00:00",
+  "count": 302,
   "performers": [
     {
       "id": "11knaxeb0",
@@ -14448,86 +14448,6 @@
       ]
     },
     {
-      "id": "vtl737lvgc",
-      "displayName": "林家 あい香",
-      "normalizedName": "林家あい香",
-      "geimei": "あい香",
-      "teigo": "林家",
-      "displayNameKana": "はやしや あいか",
-      "ranks": [
-        "前座"
-      ],
-      "category": "前座",
-      "categoryPath": "/members/z",
-      "status": "active",
-      "birthDate": "1999-03-08T15:00:00.000Z",
-      "birthDateFormat": [
-        "月日のみ表示"
-      ],
-      "birthPlace": "埼玉県",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/vtl737lvgc",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/185562ed4bea4324b21cdf0e29ba5d1e/image1.jpeg",
-      "sourceUpdatedAt": "2026-08-02T01:17:32.577Z",
-      "sourcePublishedAt": "2026-08-01T01:11:54.949Z",
-      "careerHighlights": [
-        {
-          "date": "2025-12-05T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "林家たい平に入門"
-        },
-        {
-          "date": "2026-07-31T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "前座となる　前座名「あい香」"
-        }
-      ]
-    },
-    {
-      "id": "ku0064bgo",
-      "displayName": "春風亭 いっ世",
-      "normalizedName": "春風亭いっ世",
-      "geimei": "いっ世",
-      "teigo": "春風亭",
-      "displayNameKana": "しゅんぷうてい いっせい",
-      "realName": "藤岡 佑輔",
-      "realNameKana": "ふじおか ゆうすけ",
-      "ranks": [
-        "前座"
-      ],
-      "category": "前座",
-      "categoryPath": "/members/z",
-      "status": "active",
-      "birthDate": "1997-02-19T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "北海道札幌市",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/ku0064bgo",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/d45be4bab68749b2937866b406c64bed/image0.jpeg",
-      "sourceUpdatedAt": "2026-08-24T08:46:31.001Z",
-      "sourcePublishedAt": "2026-08-01T01:12:17.326Z",
-      "careerHighlights": [
-        {
-          "date": "2026-01-13T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "春風亭一之輔に入門"
-        },
-        {
-          "date": "2026-07-31T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "前座となる　前座名「いっ世」"
-        }
-      ]
-    },
-    {
       "id": "my8htfo9fkrc",
       "displayName": "古今亭 ひでふみ",
       "normalizedName": "古今亭ひでふみ",
@@ -14691,76 +14611,6 @@
             "年月のみ表示"
           ],
           "content": "ひとり高座になる"
-        }
-      ]
-    },
-    {
-      "id": "c9nig682v3",
-      "displayName": "アサダ二世",
-      "normalizedName": "アサダ二世",
-      "geimei": "アサダ二世",
-      "displayNameKana": "あさだにせい",
-      "ranks": [
-        "色物"
-      ],
-      "category": "色物",
-      "categoryPath": "/members/i",
-      "status": "active",
-      "birthDate": "1948-03-31T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "東京都渋谷区",
-      "debayashi": "新たぬき",
-      "crest": "源氏車",
-      "keyword": "アサダ二世",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/c9nig682v3",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/3d7b6e13be5d45daa595cbad6cf4e228/%E3%82%A2%E3%82%B5%E3%83%80%E4%BA%8C%E4%B8%96_3076.jpg",
-      "sourceUpdatedAt": "2024-03-04T06:09:01.114Z",
-      "sourcePublishedAt": "2023-09-05T13:09:24.911Z",
-      "shortBio": "芝居を長く演ってきたので、それを奇術に取り入れ、新しい分野を開拓し、寄席芸としての奇術を確立したい。 \nアダチ龍光に近づきたい。",
-      "careerHighlights": [
-        {
-          "date": "1948-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "劇団『日本童話の会(日童)』に入団"
-        },
-        {
-          "date": "1952-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "劇団『東芸』に入団"
-        },
-        {
-          "date": "1963-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "北原謙二の専属司会者となる"
-        },
-        {
-          "date": "1965-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "アダチ龍光に入門"
-        },
-        {
-          "date": "1976-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "日本奇術協会理事に就任\n松竹演芸場などに定期的に出演"
-        },
-        {
-          "date": "1985-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "落語協会に入会　寄席に出演"
         }
       ]
     },
@@ -15213,80 +15063,6 @@
             "年月のみ表示"
           ],
           "content": "令和7年度（第76回） 芸術選奨 文部科学大臣新人賞（大衆芸能部門）"
-        }
-      ]
-    },
-    {
-      "id": "rhn56aklm",
-      "displayName": "綾小路 きみまろ",
-      "normalizedName": "綾小路きみまろ",
-      "geimei": "綾小路 きみまろ",
-      "displayNameKana": "あやのこうじ きみまろ",
-      "realName": "假屋美尋",
-      "realNameKana": "かりやよしひろ",
-      "ranks": [
-        "色物"
-      ],
-      "category": "色物",
-      "categoryPath": "/members/i",
-      "status": "active",
-      "birthDate": "1950-12-08T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "鹿児島県",
-      "debayashi": "手のひらに太陽を",
-      "keyword": "綾小路きみまろ",
-      "websiteURL": "http://www.kimimaro.com/",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/rhn56aklm",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/e4a1ccf090d84d229a9bd2aaa98b5790/326%E3%80%80%E7%B6%BE%E5%B0%8F%E8%B7%AF%E3%81%8D%E3%81%BF%E3%81%BE%E3%82%8D.jpg",
-      "sourceUpdatedAt": "2024-02-23T03:48:39.096Z",
-      "sourcePublishedAt": "2023-09-08T08:25:05.626Z",
-      "shortBio": "2005年現在「爆笑スーパーライブ」が180万枚を突破し、\nいろんな分野のCD制作にもチャレンジ!!",
-      "publications": "HP（http://www.kimimaro.com）にてご確認ください",
-      "careerHighlights": [
-        {
-          "dateFormat": [
-            "表示しない"
-          ],
-          "content": "現在、漫談・公演で全国行脚中"
-        },
-        {
-          "date": "1978-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "日劇で漫談デビュー\n歌謡ショーの司会と漫談で地味な活躍"
-        }
-      ],
-      "prizeHighlights": [
-        {
-          "date": "2002-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "第17回　日本ゴールドディスク大賞アルバム・オブ・ザ・イヤー"
-        },
-        {
-          "date": "2003-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "第41回　ゴールデンアロー賞話題賞"
-        },
-        {
-          "date": "2003-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "ゆうもあ大賞"
-        },
-        {
-          "date": "2004-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "第21回　浅草演芸大賞奨励賞"
         }
       ]
     },
@@ -15756,97 +15532,6 @@
             "年月のみ表示"
           ],
           "content": "「第21回 今宮漫才新人コンクール」香川登枝緒賞"
-        }
-      ]
-    },
-    {
-      "id": "0h4174l8wso",
-      "displayName": "ストレート松浦",
-      "normalizedName": "ストレート松浦",
-      "geimei": "ストレート松浦",
-      "displayNameKana": "すとれーとまつうら",
-      "ranks": [
-        "色物"
-      ],
-      "category": "色物",
-      "categoryPath": "/members/i",
-      "status": "active",
-      "birthDate": "1979-05-26T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "愛知県",
-      "keyword": "ストレート松浦",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/0h4174l8wso",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/ad385e7616574562af1868bbd7878b32/%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88%E6%9D%BE%E6%B5%A6_3802.jpg",
-      "sourceUpdatedAt": "2024-05-16T10:38:36.896Z",
-      "sourcePublishedAt": "2023-09-08T08:25:19.064Z",
-      "shortBio": "日本一過酷なステージから日本一優雅なステージまでこなすマルチシアタージャグラー。\nサーカスで培った確かな技術と寄席で学んだトークと気配りがお客様を感動と爆笑の世界へ誘います。\n日本でただ一人の大道芸ではなく、ステージ専門ジャグラーです。",
-      "careerHighlights": [
-        {
-          "date": "1997-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "ジャグラーとしてデビュー"
-        },
-        {
-          "date": "2001-04-30T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "「笑っていいとも」出演"
-        },
-        {
-          "date": "2001-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "モンゴル国立サーカスに留学"
-        },
-        {
-          "date": "2004-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "ボーイズバラエティ協会 所属"
-        },
-        {
-          "date": "2004-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "「新春かくし芸」にてネプチューン、モーニング娘。等にジャグリング指導"
-        },
-        {
-          "date": "2010-11-30T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "「情熱大陸」出演"
-        },
-        {
-          "date": "2011-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "落語協会入会"
-        }
-      ],
-      "prizeHighlights": [
-        {
-          "date": "2008-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "2009年度　国立花形演芸大賞銀賞"
-        },
-        {
-          "date": "2018-02-28T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "平成29年度　国立演芸場「花形演芸大賞」金賞"
         }
       ]
     },
