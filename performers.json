@@ -1,7 +1,7 @@
 {
   "sourceName": "落語協会",
   "sourceURL": "https://www.rakugo-kyokai.jp/members",
-  "fetchedAt": "2026-12-03T21:04:28+00:00",
+  "fetchedAt": "2026-12-04T10:45:12+00:00",
   "count": 307,
   "performers": [
     {
@@ -15924,7 +15924,7 @@
       "websiteURL": "http://www.hayashiya-azumi.com/",
       "profileURL": "https://www.rakugo-kyokai.jp/members/gd5h57baeq",
       "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/e1153ec067f24b48aef1666fb02295ce/342%E3%80%80%E6%9E%97%E5%AE%B6%E3%81%82%E3%81%9A%E3%81%BF.JPG",
-      "sourceUpdatedAt": "2024-05-16T10:37:45.543Z",
+      "sourceUpdatedAt": "2026-12-04T02:43:52.082Z",
       "sourcePublishedAt": "2023-09-08T08:25:21.978Z",
       "shortBio": "長唄の三味線を杵屋長桂之師に師事\n高座で弾き唄う端唄　小唄　俗曲の唄と三味線、様々な知識　技術を花季彌生師に師事\n\n2007年から2015年までの8年間ニッポン放送で中継レポーターを務める\n\n現在寄席や落語会で高座に上がらせていただいております。",
       "careerHighlights": [
@@ -15941,6 +15941,13 @@
             "年月のみ表示"
           ],
           "content": "三味線漫談家としての前座修行を終える"
+        },
+        {
+          "date": "2014-11-30T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "落語協会入会"
         }
       ],
       "prizeHighlights": [
@@ -15969,11 +15976,42 @@
       "birthDateFormat": [
         "年のみ表示"
       ],
+      "birthPlace": "栃木県",
       "keyword": "ニックス",
       "profileURL": "https://www.rakugo-kyokai.jp/members/lu68jv2gkmx",
       "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/91ba6dc71a6f498abd90731093cbbfb9/%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9_4350.jpg",
-      "sourceUpdatedAt": "2024-05-16T10:37:27.682Z",
-      "sourcePublishedAt": "2023-09-05T13:08:11.343Z"
+      "sourceUpdatedAt": "2026-12-04T06:21:46.513Z",
+      "sourcePublishedAt": "2023-09-05T13:08:11.343Z",
+      "careerHighlights": [
+        {
+          "date": "1997-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "姉妹で漫才コンビ結成　コンビ名「姉妹漫才フラワーⅡ」"
+        },
+        {
+          "date": "1999-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "コンビ名を「ニックス」と改名"
+        },
+        {
+          "date": "2014-11-30T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "落語協会正会員となる"
+        },
+        {
+          "date": "2023-04-30T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "春風亭一朝門下となる"
+        }
+      ]
     },
     {
       "id": "9kmrje0qf7",
