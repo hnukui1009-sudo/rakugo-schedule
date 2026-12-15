@@ -1,7 +1,7 @@
 {
   "sourceName": "落語協会",
   "sourceURL": "https://www.rakugo-kyokai.jp/members",
-  "fetchedAt": "2026-12-14T09:36:27+00:00",
+  "fetchedAt": "2026-12-15T15:33:44+00:00",
   "count": 307,
   "performers": [
     {
@@ -9954,7 +9954,7 @@
       "websiteURL": "https://yanagiya-furyu.com/",
       "profileURL": "https://www.rakugo-kyokai.jp/members/ky65zt9kmt",
       "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/6c06c32812a04b6ea79da53a0a474ffc/206%E3%80%80%E6%9F%B3%E5%AE%B6%E9%A2%A8%E6%9F%B3.jpg",
-      "sourceUpdatedAt": "2026-01-07T06:29:44.179Z",
+      "sourceUpdatedAt": "2026-12-15T06:27:15.622Z",
       "sourcePublishedAt": "2023-09-06T09:29:55.430Z",
       "shortBio": "「寄席のオータニサン」目指して、江戸落語と上方落語の二刀流に挑んでおります。\nメジャー級のお仕事お待ちしております。",
       "careerHighlights": [
@@ -10001,6 +10001,13 @@
             "年月のみ表示"
           ],
           "content": "令和4年度　国立演芸場「花形演芸大賞」銀賞"
+        },
+        {
+          "date": "2026-12-10T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "渋谷らくご創作大賞2026　大賞"
         }
       ]
     },
