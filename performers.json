@@ -1,8 +1,8 @@
 {
   "sourceName": "落語協会",
   "sourceURL": "https://www.rakugo-kyokai.jp/members",
-  "fetchedAt": "2026-12-17T01:52:56+00:00",
-  "count": 307,
+  "fetchedAt": "2026-12-18T00:52:13+00:00",
+  "count": 305,
   "performers": [
     {
       "id": "11knaxeb0",
@@ -5614,7 +5614,7 @@
       "websiteURL": "http://www.hikoichi.com/",
       "profileURL": "https://www.rakugo-kyokai.jp/members/fmxpkfhtam",
       "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/31ffdb692749447a851973619aa5b240/%E6%9E%97%E5%AE%B6%E5%BD%A6%E3%81%84%E3%81%A1_3544.jpg",
-      "sourceUpdatedAt": "2026-01-07T07:03:25.281Z",
+      "sourceUpdatedAt": "2026-12-17T05:05:22.324Z",
       "sourcePublishedAt": "2023-09-06T09:26:40.084Z",
       "shortBio": "★オリジナルの落語を数多く創作。\nひとり会「喋り倒し」他独演会を各地で定期的に開催。\n～～～～～～～～～～～～～～～～\nアウトドア派!として国内外の水辺で戯れは、趣味の域を超えライフワークなっている。\nミクロネシア沈没戦艦ダイビング(1996年)、タイピピ島秘法旅(1998年)、沖縄座間味無人島シーカヤック(1999年)、カナダユーコン川カヌーでの300キロ下り野宿熊三昧(2003年)、シルクロード玄奘三蔵辿る砂漠旅(2005年)、ロシアバイカル湖古代文字の旅(2006年)･･･などなど\n\n詳細は↓HPまで♪。",
       "publications": "DVD:「彦いち噺　創編・礎編」(竹書房)\n　　　　「彦いち喋り倒し～カナダユーコン川を下る」(コロンビアミュージックエンターティメント)\n書籍：写文集「楽写(がくしゃ)」(小学館)\n　　　　「いただき人生訓」(ポプラ社)\n　　　　「楽語・SWAすばる寄席」(集英社)\n　　　　【監修/作品協力】漫画「え～カミさんを一席」(講談社)",
@@ -5624,7 +5624,7 @@
           "dateFormat": [
             "年のみ表示"
           ],
-          "content": "林家木久蔵(現木久扇)に入門"
+          "content": "林家木久蔵(現・木久扇)に入門"
         },
         {
           "date": "1989-11-30T15:00:00.000Z",
@@ -17676,80 +17676,6 @@
       ]
     },
     {
-      "id": "6smn34zlu",
-      "displayName": "翁家 小楽",
-      "normalizedName": "翁家小楽",
-      "geimei": "小楽",
-      "teigo": "翁家",
-      "displayNameKana": "おきなや こらく",
-      "realName": "石井慶一",
-      "realNameKana": "いしいけいいち",
-      "ranks": [
-        "物故者"
-      ],
-      "category": "物故者",
-      "categoryPath": "/members/b",
-      "status": "deceased",
-      "birthDate": "1944-03-17T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "東京都台東区",
-      "debayashi": "伊勢津",
-      "crest": "丸に井桁",
-      "keyword": "翁家小楽",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/6smn34zlu",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/deb4c6dac562498c90fa01918c7121b2/65c43e1b74f59.jpg",
-      "sourceUpdatedAt": "2024-03-25T14:39:50.938Z",
-      "sourcePublishedAt": "2023-09-08T08:24:58.399Z",
-      "careerHighlights": [
-        {
-          "date": "1951-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "父、二代目翁家和楽(宝家楽翁)に入門"
-        },
-        {
-          "date": "1957-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "四代目「翁家小楽」を襲名"
-        },
-        {
-          "date": "1962-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "翁家トリオに加入"
-        },
-        {
-          "date": "1977-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "芸術祭優秀賞"
-        },
-        {
-          "date": "1981-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "翁家トリオ解散\n兄である三代目翁家和楽とコンビ結成"
-        }
-      ],
-      "prizeHighlights": [
-        {
-          "date": "1977-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "文化庁芸術祭優秀賞"
-        }
-      ]
-    },
-    {
       "id": "z9x42raaq6gz",
       "displayName": "大瀬 ゆめじ",
       "normalizedName": "大瀬ゆめじ",
@@ -18047,123 +17973,6 @@
             "年月のみ表示"
           ],
           "content": "真打昇進"
-        }
-      ]
-    },
-    {
-      "id": "yi2ytm5zg",
-      "displayName": "三遊亭 圓窓",
-      "normalizedName": "三遊亭圓窓",
-      "geimei": "圓窓",
-      "teigo": "三遊亭",
-      "displayNameKana": "さんゆうてい えんそう",
-      "realName": "橋本 八郎",
-      "realNameKana": "はしもと はちろう",
-      "ranks": [
-        "物故者"
-      ],
-      "category": "物故者",
-      "categoryPath": "/members/b",
-      "status": "deceased",
-      "birthDate": "1940-10-02T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "東京都江東区深川生まれ　豊島区育ち",
-      "debayashi": "新曲浦島",
-      "crest": "三ツ組橘",
-      "keyword": "三遊亭圓窓",
-      "websiteURL": "http://ensou-dakudaku.net/",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/yi2ytm5zg",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/20c0d0eac91d44668d54cb47b41c8783/639e90e7bb0ff.jpg",
-      "sourceUpdatedAt": "2024-02-23T03:56:21.794Z",
-      "sourcePublishedAt": "2023-09-05T06:40:46.777Z",
-      "shortBio": "寄席を満員にすること\n噺家は個人芸だが「個とともに集団を考える噺家」を育成したい。\n五百噺は2001年にゴールしました。\n小学4学年からの落語の授業の完全実施を目指す。",
-      "publications": "著書：「落語の授業」(少年写真新聞社)\nCD　ソニー",
-      "careerHighlights": [
-        {
-          "date": "1959-02-28T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "八代目春風亭柳枝に入門　前座名「枝女吉」"
-        },
-        {
-          "date": "1959-09-30T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "柳枝歿後、六代目三遊亭円生門下へ「吉生」と改名"
-        },
-        {
-          "date": "1962-10-31T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "二ツ目昇進"
-        },
-        {
-          "date": "1969-02-28T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "真打昇進　六代目「三遊亭円窓」を襲名"
-        },
-        {
-          "date": "1972-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "ライフワーク「円窓五百噺を聴く会」スタート"
-        },
-        {
-          "date": "1978-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "落語協会理事に就任"
-        },
-        {
-          "date": "1987-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "PC通信による「円窓五百噺全集」スタート"
-        },
-        {
-          "date": "1996-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "芝居落語「猫の忠信」で宙乗りを披露"
-        },
-        {
-          "date": "1998-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "ホームページ「円窓落語大百科事典」スタート"
-        },
-        {
-          "date": "1999-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "小学四年生の国語教科書に円窓の「ぞろぞろ」が載る　\n日大芸術学部の講師"
-        },
-        {
-          "date": "2005-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "落語協会理事を退任"
-        },
-        {
-          "date": "2005-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "落語協会相談役に就任"
         }
       ]
     },
