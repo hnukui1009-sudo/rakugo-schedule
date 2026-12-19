@@ -1,7 +1,7 @@
 {
   "sourceName": "落語協会",
   "sourceURL": "https://www.rakugo-kyokai.jp/members",
-  "fetchedAt": "2026-12-18T00:52:13+00:00",
+  "fetchedAt": "2026-12-19T00:46:04+00:00",
   "count": 305,
   "performers": [
     {
@@ -5285,67 +5285,6 @@
             "表示しない"
           ],
           "content": "板橋区民文化特別賞"
-        }
-      ]
-    },
-    {
-      "id": "qsr9k6c4ph",
-      "displayName": "林家 きく姫",
-      "normalizedName": "林家きく姫",
-      "geimei": "きく姫",
-      "teigo": "林家",
-      "displayNameKana": "はやしや きくひめ",
-      "realName": "松本 恋由姫",
-      "realNameKana": "まつもと こゆき",
-      "ranks": [
-        "真打"
-      ],
-      "category": "真打",
-      "categoryPath": "/members",
-      "status": "active",
-      "birthDate": "1900-05-07T15:00:00.000Z",
-      "birthDateFormat": [
-        "月日のみ表示"
-      ],
-      "birthPlace": "愛媛県松山市",
-      "debayashi": "娘道成寺",
-      "crest": "光琳蔦",
-      "keyword": "林家きく姫",
-      "websiteURL": "https://www.instagram.com/kikuhime_hayashiya/",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/qsr9k6c4ph",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/e5f9e789568e461a8b7352485827d309/%E6%9E%97%E5%AE%B6%E3%81%8D%E3%81%8F%E5%A7%AB.jpg",
-      "sourceUpdatedAt": "2026-01-07T07:11:09.909Z",
-      "sourcePublishedAt": "2023-09-06T09:26:36.222Z",
-      "shortBio": "NHK「知るを楽しむ」”歴史に好奇心”案内役。\nテレビ朝日「東京サイト」案内役。\n\n事務所　(有)トヨタアート　toyota-art.jp",
-      "publications": "DVD：｢花緑･きく姫の落語がいっぱい　その1～3」(TDKコア)",
-      "careerHighlights": [
-        {
-          "date": "1987-03-31T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "林家木久蔵(現木久扇)に入門"
-        },
-        {
-          "date": "1987-09-30T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "前座となる"
-        },
-        {
-          "date": "1990-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "二ツ目昇進"
-        },
-        {
-          "date": "2001-08-31T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "真打昇進"
         }
       ]
     },
@@ -13242,80 +13181,6 @@
       ]
     },
     {
-      "id": "3lcxoqyjiez",
-      "displayName": "柳亭 市松",
-      "normalizedName": "柳亭市松",
-      "geimei": "市松",
-      "teigo": "柳亭",
-      "displayNameKana": "りゅうてい いちまつ",
-      "realName": "佐野 太志",
-      "realNameKana": "さの たいし",
-      "ranks": [
-        "二ツ目"
-      ],
-      "category": "二ツ目",
-      "categoryPath": "/members/f",
-      "status": "active",
-      "birthDate": "1991-02-26T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "山梨県南巨摩郡南部町",
-      "debayashi": "武田節",
-      "crest": "丸に花菱",
-      "keyword": "柳亭市松",
-      "websiteURL": "https://ichimatsu-ryutei-1.jimdosite.com/",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/3lcxoqyjiez",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/4ac87d9279d64494aa9102840be8ae13/275%E3%80%80%E6%9F%B3%E4%BA%AD%E5%B8%82%E6%9D%BE.jpg",
-      "sourceUpdatedAt": "2026-11-17T06:14:01.289Z",
-      "sourcePublishedAt": "2023-09-05T12:52:51.455Z",
-      "shortBio": "Instagram\nhttps://www.instagram.com/ichimatsudayo/",
-      "careerHighlights": [
-        {
-          "date": "2009-02-28T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "山梨県立身延高等学校卒業"
-        },
-        {
-          "date": "2013-02-28T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "関東学院大学法学部卒業"
-        },
-        {
-          "date": "2015-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "関東学院大学法科大学院を中途退学"
-        },
-        {
-          "date": "2017-06-30T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "柳亭市馬に入門"
-        },
-        {
-          "date": "2018-08-31T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "前座となる　前座名「市松」"
-        },
-        {
-          "date": "2023-02-10T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "二ツ目昇進"
-        }
-      ]
-    },
-    {
       "id": "ixqgch0igi",
       "displayName": "吉原 あさひ",
       "normalizedName": "吉原あさひ",
@@ -17676,6 +17541,80 @@
       ]
     },
     {
+      "id": "6smn34zlu",
+      "displayName": "翁家 小楽",
+      "normalizedName": "翁家小楽",
+      "geimei": "小楽",
+      "teigo": "翁家",
+      "displayNameKana": "おきなや こらく",
+      "realName": "石井慶一",
+      "realNameKana": "いしいけいいち",
+      "ranks": [
+        "物故者"
+      ],
+      "category": "物故者",
+      "categoryPath": "/members/b",
+      "status": "deceased",
+      "birthDate": "1944-03-17T15:00:00.000Z",
+      "birthDateFormat": [
+        "全て表示"
+      ],
+      "birthPlace": "東京都台東区",
+      "debayashi": "伊勢津",
+      "crest": "丸に井桁",
+      "keyword": "翁家小楽",
+      "profileURL": "https://www.rakugo-kyokai.jp/members/6smn34zlu",
+      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/deb4c6dac562498c90fa01918c7121b2/65c43e1b74f59.jpg",
+      "sourceUpdatedAt": "2024-03-25T14:39:50.938Z",
+      "sourcePublishedAt": "2023-09-08T08:24:58.399Z",
+      "careerHighlights": [
+        {
+          "date": "1951-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "父、二代目翁家和楽(宝家楽翁)に入門"
+        },
+        {
+          "date": "1957-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "四代目「翁家小楽」を襲名"
+        },
+        {
+          "date": "1962-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "翁家トリオに加入"
+        },
+        {
+          "date": "1977-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "芸術祭優秀賞"
+        },
+        {
+          "date": "1981-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "翁家トリオ解散\n兄である三代目翁家和楽とコンビ結成"
+        }
+      ],
+      "prizeHighlights": [
+        {
+          "date": "1977-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "文化庁芸術祭優秀賞"
+        }
+      ]
+    },
+    {
       "id": "z9x42raaq6gz",
       "displayName": "大瀬 ゆめじ",
       "normalizedName": "大瀬ゆめじ",
@@ -17973,6 +17912,123 @@
             "年月のみ表示"
           ],
           "content": "真打昇進"
+        }
+      ]
+    },
+    {
+      "id": "yi2ytm5zg",
+      "displayName": "三遊亭 圓窓",
+      "normalizedName": "三遊亭圓窓",
+      "geimei": "圓窓",
+      "teigo": "三遊亭",
+      "displayNameKana": "さんゆうてい えんそう",
+      "realName": "橋本 八郎",
+      "realNameKana": "はしもと はちろう",
+      "ranks": [
+        "物故者"
+      ],
+      "category": "物故者",
+      "categoryPath": "/members/b",
+      "status": "deceased",
+      "birthDate": "1940-10-02T15:00:00.000Z",
+      "birthDateFormat": [
+        "全て表示"
+      ],
+      "birthPlace": "東京都江東区深川生まれ　豊島区育ち",
+      "debayashi": "新曲浦島",
+      "crest": "三ツ組橘",
+      "keyword": "三遊亭圓窓",
+      "websiteURL": "http://ensou-dakudaku.net/",
+      "profileURL": "https://www.rakugo-kyokai.jp/members/yi2ytm5zg",
+      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/20c0d0eac91d44668d54cb47b41c8783/639e90e7bb0ff.jpg",
+      "sourceUpdatedAt": "2024-02-23T03:56:21.794Z",
+      "sourcePublishedAt": "2023-09-05T06:40:46.777Z",
+      "shortBio": "寄席を満員にすること\n噺家は個人芸だが「個とともに集団を考える噺家」を育成したい。\n五百噺は2001年にゴールしました。\n小学4学年からの落語の授業の完全実施を目指す。",
+      "publications": "著書：「落語の授業」(少年写真新聞社)\nCD　ソニー",
+      "careerHighlights": [
+        {
+          "date": "1959-02-28T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "八代目春風亭柳枝に入門　前座名「枝女吉」"
+        },
+        {
+          "date": "1959-09-30T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "柳枝歿後、六代目三遊亭円生門下へ「吉生」と改名"
+        },
+        {
+          "date": "1962-10-31T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "二ツ目昇進"
+        },
+        {
+          "date": "1969-02-28T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "真打昇進　六代目「三遊亭円窓」を襲名"
+        },
+        {
+          "date": "1972-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "ライフワーク「円窓五百噺を聴く会」スタート"
+        },
+        {
+          "date": "1978-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "落語協会理事に就任"
+        },
+        {
+          "date": "1987-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "PC通信による「円窓五百噺全集」スタート"
+        },
+        {
+          "date": "1996-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "芝居落語「猫の忠信」で宙乗りを披露"
+        },
+        {
+          "date": "1998-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "ホームページ「円窓落語大百科事典」スタート"
+        },
+        {
+          "date": "1999-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "小学四年生の国語教科書に円窓の「ぞろぞろ」が載る　\n日大芸術学部の講師"
+        },
+        {
+          "date": "2005-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "落語協会理事を退任"
+        },
+        {
+          "date": "2005-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "落語協会相談役に就任"
         }
       ]
     },
