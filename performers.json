@@ -1,8 +1,8 @@
 {
   "sourceName": "落語協会",
   "sourceURL": "https://www.rakugo-kyokai.jp/members",
-  "fetchedAt": "2026-12-19T00:46:04+00:00",
-  "count": 305,
+  "fetchedAt": "2026-12-20T00:01:53+00:00",
+  "count": 302,
   "performers": [
     {
       "id": "11knaxeb0",
@@ -4610,96 +4610,6 @@
       ]
     },
     {
-      "id": "djoclkjy0m4",
-      "displayName": "五明樓 玉の輔",
-      "normalizedName": "五明樓玉の輔",
-      "geimei": "玉の輔",
-      "teigo": "五明樓",
-      "displayNameKana": "ごめいろう たまのすけ",
-      "realName": "鈴木 隆司",
-      "realNameKana": "すずき たかし",
-      "ranks": [
-        "真打"
-      ],
-      "category": "真打",
-      "categoryPath": "/members",
-      "status": "active",
-      "birthDate": "1966-01-03T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "神奈川県横浜市",
-      "debayashi": "お猿のかごや",
-      "crest": "光琳蔦の中陰",
-      "keyword": "五明樓玉の輔",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/djoclkjy0m4",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/aa1b777e75464277a1f8488a2b4cd0be/96%E3%80%80%E4%BA%94%E6%98%8E%E6%A8%93%E7%8E%89%E3%81%AE%E8%BC%94.jpg",
-      "sourceUpdatedAt": "2024-07-19T08:15:54.165Z",
-      "sourcePublishedAt": "2023-09-06T09:26:27.807Z",
-      "shortBio": "落語協会サッカー部副キャプテン。\nサッカーイベント、番組司会をこなす。（ジーコに浴衣をプレゼントしました）\nデジタルTVガイド「旬めし道場」タイトル文字（2004年4月～10月）\n「円朝まつり」ポスター題字(2005年)\n「スケすけイチバ」池袋演芸場(年2回)\nサッポロ雫生CMナレーション（2006年）\n「笑点Jr.」(CS日本テレビ)レギュラー出演\n関西電力CMナレーション（2008年）\nオリヒロCMナレーション（2011年）\n1日、11日、21日『噺家の手ぬぐい』ブログ更新",
-      "publications": "書籍：「噺家の手ぬぐい」(日東書院本社)",
-      "careerHighlights": [
-        {
-          "date": "1985-03-31T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "春風亭小朝に入門"
-        },
-        {
-          "date": "1985-08-31T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "前座となる　前座名「あさ市」"
-        },
-        {
-          "date": "1989-04-30T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "二ツ目昇進"
-        },
-        {
-          "date": "1998-08-31T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "真打昇進　「五明樓玉の輔」と改名"
-        },
-        {
-          "date": "2009-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "落語協会理事に就任"
-        },
-        {
-          "date": "2024-07-17T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "落語協会常任理事に就任"
-        }
-      ],
-      "prizeHighlights": [
-        {
-          "date": "1999-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "国立劇場花形若手演芸会銀賞"
-        },
-        {
-          "date": "2003-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "彩の国落語大賞技能賞"
-        }
-      ]
-    },
-    {
       "id": "wj6op38on6",
       "displayName": "三遊亭 金馬",
       "normalizedName": "三遊亭金馬",
@@ -5289,6 +5199,67 @@
       ]
     },
     {
+      "id": "qsr9k6c4ph",
+      "displayName": "林家 きく姫",
+      "normalizedName": "林家きく姫",
+      "geimei": "きく姫",
+      "teigo": "林家",
+      "displayNameKana": "はやしや きくひめ",
+      "realName": "松本 恋由姫",
+      "realNameKana": "まつもと こゆき",
+      "ranks": [
+        "真打"
+      ],
+      "category": "真打",
+      "categoryPath": "/members",
+      "status": "active",
+      "birthDate": "1900-05-07T15:00:00.000Z",
+      "birthDateFormat": [
+        "月日のみ表示"
+      ],
+      "birthPlace": "愛媛県松山市",
+      "debayashi": "娘道成寺",
+      "crest": "光琳蔦",
+      "keyword": "林家きく姫",
+      "websiteURL": "https://www.instagram.com/kikuhime_hayashiya/",
+      "profileURL": "https://www.rakugo-kyokai.jp/members/qsr9k6c4ph",
+      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/e5f9e789568e461a8b7352485827d309/%E6%9E%97%E5%AE%B6%E3%81%8D%E3%81%8F%E5%A7%AB.jpg",
+      "sourceUpdatedAt": "2026-01-07T07:11:09.909Z",
+      "sourcePublishedAt": "2023-09-06T09:26:36.222Z",
+      "shortBio": "NHK「知るを楽しむ」”歴史に好奇心”案内役。\nテレビ朝日「東京サイト」案内役。\n\n事務所　(有)トヨタアート　toyota-art.jp",
+      "publications": "DVD：｢花緑･きく姫の落語がいっぱい　その1～3」(TDKコア)",
+      "careerHighlights": [
+        {
+          "date": "1987-03-31T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "林家木久蔵(現木久扇)に入門"
+        },
+        {
+          "date": "1987-09-30T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "前座となる"
+        },
+        {
+          "date": "1990-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "二ツ目昇進"
+        },
+        {
+          "date": "2001-08-31T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "真打昇進"
+        }
+      ]
+    },
+    {
       "id": "listw2jqp",
       "displayName": "柳家 一琴",
       "normalizedName": "柳家一琴",
@@ -5435,95 +5406,6 @@
             "全て表示"
           ],
           "content": "三代目「古今亭圓菊」を襲名"
-        }
-      ]
-    },
-    {
-      "id": "e07po7r41",
-      "displayName": "入船亭 扇辰",
-      "normalizedName": "入船亭扇辰",
-      "geimei": "扇辰",
-      "teigo": "入船亭",
-      "displayNameKana": "いりふねてい せんたつ",
-      "realName": "川越 辰朗",
-      "realNameKana": "かわごえ たつろう",
-      "ranks": [
-        "真打"
-      ],
-      "category": "真打",
-      "categoryPath": "/members",
-      "status": "active",
-      "birthDate": "1964-02-12T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "新潟県長岡市",
-      "debayashi": "から傘",
-      "crest": "つたの葉",
-      "keyword": "入船亭扇辰",
-      "websiteURL": "http://sentatsu-irifunet.com/",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/e07po7r41",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/840a70e301174559865f69d0152d7641/%E5%85%A5%E8%88%B9%E4%BA%AD%E6%89%87%E8%BE%B0.jpg",
-      "sourceUpdatedAt": "2026-06-23T08:08:51.229Z",
-      "sourcePublishedAt": "2023-09-05T13:11:00.744Z",
-      "shortBio": "噺家らしく、噺家ぶらず、いい落語をで演じていきたい。",
-      "careerHighlights": [
-        {
-          "dateFormat": [
-            "表示しない"
-          ],
-          "content": "現在　「にっかん飛切り落語会」\n　　　　「日本演芸若手研精会」\n　　　　「漫性ろくまく宴」等にレギュラー出演の他　\n　　　地域の落語会にも積極的に出演\n　　　長岡ケーブルテレビ「扇辰ひとり会」放映中"
-        },
-        {
-          "date": "1988-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "九代目入船亭扇橋に入門　前座名「扇たつ」"
-        },
-        {
-          "date": "1993-04-30T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "二ツ目昇進　「扇辰」と改名"
-        },
-        {
-          "date": "2002-02-28T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "真打昇進"
-        },
-        {
-          "date": "2024-06-25T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "落語協会理事に就任"
-        }
-      ],
-      "prizeHighlights": [
-        {
-          "date": "1997-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "にっかん飛切り落語会努力賞"
-        },
-        {
-          "date": "1998-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "にっかん飛切り落語会努力賞"
-        },
-        {
-          "date": "2000-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "にっかん飛切り落語会奨励賞"
         }
       ]
     },
@@ -11499,65 +11381,6 @@
       ]
     },
     {
-      "id": "96ooh5941",
-      "displayName": "三遊亭 歌ちどき",
-      "normalizedName": "三遊亭歌ちどき",
-      "geimei": "歌ちどき",
-      "teigo": "三遊亭",
-      "displayNameKana": "さんゆうてい かちどき",
-      "realName": "塩満 拓也",
-      "realNameKana": "しおみつ たくや",
-      "ranks": [
-        "二ツ目"
-      ],
-      "category": "二ツ目",
-      "categoryPath": "/members/f",
-      "status": "active",
-      "birthDate": "1992-09-15T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "鹿児島県鹿児島市",
-      "debayashi": "茶碗むしの唄",
-      "keyword": "三遊亭歌実　三遊亭歌ちどき",
-      "websiteURL": "https://www.instagram.com/sanyuteikachidoki/",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/96ooh5941",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/90e8b8808c70477c9e0a8b18130f2045/%E4%B8%89%E9%81%8A%E4%BA%AD%E6%AD%8C%E3%81%A1%E3%81%A9%E3%81%8D%EF%BC%88%E5%80%8B%E4%BA%BA%EF%BC%89.jpg",
-      "sourceUpdatedAt": "2026-10-25T06:10:26.237Z",
-      "sourcePublishedAt": "2023-09-06T09:30:53.410Z",
-      "shortBio": "鹿児島実業高校出身の歌ちどきです。\n新作、古典問わずお客様にたくさい笑って頂けるような高座を目指しております。",
-      "careerHighlights": [
-        {
-          "date": "2013-01-31T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "三遊亭歌之介（現・四代目圓歌）に入門"
-        },
-        {
-          "date": "2014-04-30T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "前座となる　前座名「歌実」"
-        },
-        {
-          "date": "2017-05-20T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "二ツ目昇進"
-        },
-        {
-          "date": "2026-07-20T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "歌武蔵門下となる　「歌ちどき」と改名"
-        }
-      ]
-    },
-    {
       "id": "iuviij3u4a",
       "displayName": "春風亭 朝奏",
       "normalizedName": "春風亭朝奏",
@@ -12726,67 +12549,6 @@
       ]
     },
     {
-      "id": "mn0234d61l4",
-      "displayName": "三遊亭 歌彦",
-      "normalizedName": "三遊亭歌彦",
-      "geimei": "歌彦",
-      "teigo": "三遊亭",
-      "displayNameKana": "さんゆうてい うたひこ",
-      "realName": "原田 仁樹",
-      "realNameKana": "はらだ にき",
-      "ranks": [
-        "二ツ目"
-      ],
-      "category": "二ツ目",
-      "categoryPath": "/members/f",
-      "status": "active",
-      "birthDate": "1994-04-18T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "高知県",
-      "debayashi": "しばてん音頭",
-      "crest": "片喰",
-      "keyword": "三遊亭歌彦",
-      "websiteURL": "https://utahiko-3yutei.com/",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/mn0234d61l4",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/8a316c4eb09040a1a1c59056aed636a6/268%E3%80%80%E4%B8%89%E9%81%8A%E4%BA%AD%E6%AD%8C%E5%BD%A6.jpg",
-      "sourceUpdatedAt": "2026-10-08T04:32:28.049Z",
-      "sourcePublishedAt": "2023-09-06T09:31:19.328Z",
-      "careerHighlights": [
-        {
-          "date": "2017-02-28T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "三遊亭歌奴に入門"
-        },
-        {
-          "date": "2018-01-20T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "前座となる　前座名「歌つを」"
-        },
-        {
-          "date": "2021-02-28T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "二ツ目昇進　「歌彦」と改名"
-        }
-      ],
-      "prizeHighlights": [
-        {
-          "date": "2026-09-30T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "第四回水戸みやぎん寄席席亭賞"
-        }
-      ]
-    },
-    {
       "id": "sj1gloc585",
       "displayName": "入船亭 扇太",
       "normalizedName": "入船亭扇太",
@@ -13177,6 +12939,80 @@
             "年月のみ表示"
           ],
           "content": "第5回 プリモ芸術コンクール・落語部門　準グランプリ"
+        }
+      ]
+    },
+    {
+      "id": "3lcxoqyjiez",
+      "displayName": "柳亭 市松",
+      "normalizedName": "柳亭市松",
+      "geimei": "市松",
+      "teigo": "柳亭",
+      "displayNameKana": "りゅうてい いちまつ",
+      "realName": "佐野 太志",
+      "realNameKana": "さの たいし",
+      "ranks": [
+        "二ツ目"
+      ],
+      "category": "二ツ目",
+      "categoryPath": "/members/f",
+      "status": "active",
+      "birthDate": "1991-02-26T15:00:00.000Z",
+      "birthDateFormat": [
+        "全て表示"
+      ],
+      "birthPlace": "山梨県南巨摩郡南部町",
+      "debayashi": "武田節",
+      "crest": "丸に花菱",
+      "keyword": "柳亭市松",
+      "websiteURL": "https://ichimatsu-ryutei-1.jimdosite.com/",
+      "profileURL": "https://www.rakugo-kyokai.jp/members/3lcxoqyjiez",
+      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/4ac87d9279d64494aa9102840be8ae13/275%E3%80%80%E6%9F%B3%E4%BA%AD%E5%B8%82%E6%9D%BE.jpg",
+      "sourceUpdatedAt": "2026-11-17T06:14:01.289Z",
+      "sourcePublishedAt": "2023-09-05T12:52:51.455Z",
+      "shortBio": "Instagram\nhttps://www.instagram.com/ichimatsudayo/",
+      "careerHighlights": [
+        {
+          "date": "2009-02-28T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "山梨県立身延高等学校卒業"
+        },
+        {
+          "date": "2013-02-28T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "関東学院大学法学部卒業"
+        },
+        {
+          "date": "2015-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "関東学院大学法科大学院を中途退学"
+        },
+        {
+          "date": "2017-06-30T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "柳亭市馬に入門"
+        },
+        {
+          "date": "2018-08-31T15:00:00.000Z",
+          "dateFormat": [
+            "全て表示"
+          ],
+          "content": "前座となる　前座名「市松」"
+        },
+        {
+          "date": "2023-02-10T15:00:00.000Z",
+          "dateFormat": [
+            "全て表示"
+          ],
+          "content": "二ツ目昇進"
         }
       ]
     },
@@ -16932,35 +16768,6 @@
       "profileURL": "https://www.rakugo-kyokai.jp/members/r5885jksr2fr",
       "sourceUpdatedAt": "2024-02-23T03:51:33.043Z",
       "sourcePublishedAt": "2023-09-05T10:26:04.282Z",
-      "careerHighlights": [
-        {
-          "date": "2016-03-31T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "落語協会入会"
-        }
-      ]
-    },
-    {
-      "id": "mfzqznc842",
-      "displayName": "森吉 あき",
-      "normalizedName": "森吉あき",
-      "geimei": "森吉 あき",
-      "displayNameKana": "もりよし あき",
-      "ranks": [
-        "お囃子"
-      ],
-      "category": "お囃子",
-      "categoryPath": "/members/o",
-      "status": "active",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "keyword": "森吉あき",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/mfzqznc842",
-      "sourceUpdatedAt": "2024-02-23T03:51:35.726Z",
-      "sourcePublishedAt": "2023-09-05T10:26:36.140Z",
       "careerHighlights": [
         {
           "date": "2016-03-31T15:00:00.000Z",
