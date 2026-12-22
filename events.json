@@ -1,86 +1,7 @@
 {
-  "updatedAt": "2026-12-21T09:35:21+09:00",
-  "performerDirectoryUpdatedAt": "2026-12-21T00:35:21+00:00",
+  "updatedAt": "2026-12-22T11:48:45+09:00",
+  "performerDirectoryUpdatedAt": "2026-12-22T02:48:45+00:00",
   "events": [
-    {
-      "id": "geikyo-jyoseki-17731",
-      "title": "浅草演芸ホール 十二月下席　12月21日〜27日",
-      "category": "yose",
-      "categoryLabel": "寄席",
-      "startAt": "2026-12-21T12:00:00+09:00",
-      "endAt": "2026-12-27T20:30:00+09:00",
-      "venueName": "浅草演芸ホール",
-      "area": "浅草",
-      "prefecture": "東京都",
-      "performers": [
-
-      ],
-      "description": "落語芸術協会の定席スケジュール掲載情報。",
-      "sourceName": "落語芸術協会",
-      "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17731",
-      "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17731",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
-      "firstSeenAt": "2026-11-06T10:41:52+09:00"
-    },
-    {
-      "id": "geikyo-jyoseki-17828",
-      "title": "お江戸上野広小路亭 育成公演「柏枝ジャパン」　12月21日〜21日",
-      "category": "yose",
-      "categoryLabel": "寄席",
-      "startAt": "2026-12-21T12:00:00+09:00",
-      "endAt": "2026-12-21T20:30:00+09:00",
-      "venueName": "お江戸上野広小路亭",
-      "area": "上野",
-      "prefecture": "東京都",
-      "performers": [
-
-      ],
-      "description": "落語芸術協会の定席スケジュール掲載情報。",
-      "sourceName": "落語芸術協会",
-      "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17828",
-      "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17828",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
-      "firstSeenAt": "2026-12-09T14:58:57+09:00"
-    },
-    {
-      "id": "geikyo-jyoseki-17762",
-      "title": "花座（仙台） 十二月下席　12月21日〜23日",
-      "category": "yose",
-      "categoryLabel": "寄席",
-      "startAt": "2026-12-21T12:00:00+09:00",
-      "endAt": "2026-12-23T20:30:00+09:00",
-      "venueName": "花座（仙台）",
-      "area": "仙台",
-      "prefecture": "宮城県",
-      "performers": [
-
-      ],
-      "description": "落語芸術協会の定席スケジュール掲載情報。",
-      "sourceName": "落語芸術協会",
-      "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17762",
-      "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17762",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
-      "firstSeenAt": "2026-11-16T10:11:32+09:00"
-    },
-    {
-      "id": "kodankyokai-https-kodankyokai-jp-e7-90-b4-e8-aa-bf-e4-ba-94-e5-a4-9c-e3-80-80-e9-88-b4-e6-9c-ac-e6-bc-94-e8-8a-b8-e5-a0-b4-e5-b9-b4-e6-9c-ab-e7-89-b9-e5-88-a5-e8-88-88-e8-a1-8c-instance-id-13095",
-      "title": "琴調五夜　鈴本演芸場年末特別興行",
-      "category": "kodan",
-      "categoryLabel": "講談",
-      "startAt": "2026-12-21T12:00:00+09:00",
-      "prefecture": "東京都",
-      "priceText": "一般3,500円／学生2,500円／小人1,500円協会員出演：伊織／琴凌／貞鏡琴調演題：木村重成番組詳細は下の鈴本演芸場ホームぺージにてご確認下さい１２月下席夜の部問合せ：03-3834-5906（午前11時30分より午後7時まで）鈴本演芸場※12月下席　12月21日（月）～25日（金）まで鈴本演芸場にて\" />",
-      "description": "鈴本演芸場年末特別興行暮れの鈴本　琴調五夜～昼酒や　今年は今年　暦買う～豊臣兄弟名残噺開演：17時料金：一般3,500円／学生2,500円／小人1,500円協会員出演：伊織／琴凌／貞鏡琴調演題：木村重成番組詳細は下の鈴本演芸場ホームぺージにてご確認下さい１２月下席夜の部問合せ：03-3834-5906（午前11時30分より午後7時まで）鈴本演芸場※12月下席　12月21日（月）～25日（金）まで鈴本演芸場にて",
-      "sourceName": "講談協会",
-      "sourceURL": "https://kodankyokai.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%90%b4%e8%aa%bf%e4%ba%94%e5%a4%9c%e3%80%80%e9%88%b4%e6%9c%ac%e6%bc%94%e8%8a%b8%e5%a0%b4%e5%b9%b4%e6%9c%ab%e7%89%b9%e5%88%a5%e8%88%88%e8%a1%8c/?instance_id=13095",
-      "ticketURL": "https://kodankyokai.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%90%b4%e8%aa%bf%e4%ba%94%e5%a4%9c%e3%80%80%e9%88%b4%e6%9c%ac%e6%bc%94%e8%8a%b8%e5%a0%b4%e5%b9%b4%e6%9c%ab%e7%89%b9%e5%88%a5%e8%88%88%e8%a1%8c/?instance_id=13095",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
-      "firstSeenAt": "2026-12-01T19:02:25+09:00"
-    },
     {
       "id": "geikyo-jyoseki-17829",
       "title": "お江戸上野広小路亭 育成公演「やぶさめ落語会 7本目」　12月22日〜22日",
@@ -98,8 +19,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17829",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17829",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-09T14:58:57+09:00"
     },
     {
@@ -114,8 +35,8 @@
       "sourceName": "講談協会",
       "sourceURL": "https://kodankyokai.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%be%a9%e5%a3%ab%e4%bc%9d%e8%ac%9b%e8%ab%87%e4%bc%9a-2/?instance_id=12931",
       "ticketURL": "https://kodankyokai.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%be%a9%e5%a3%ab%e4%bc%9d%e8%ac%9b%e8%ab%87%e4%bc%9a-2/?instance_id=12931",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-01T19:02:25+09:00"
     },
     {
@@ -130,8 +51,8 @@
       "sourceName": "講談協会",
       "sourceURL": "https://kodankyokai.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%a5%9e%e7%94%b0%e3%81%99%e3%81%bf%e3%82%8c%e4%b8%80%e9%96%80%e4%bc%9a-7/?instance_id=12958",
       "ticketURL": "https://kodankyokai.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%a5%9e%e7%94%b0%e3%81%99%e3%81%bf%e3%82%8c%e4%b8%80%e9%96%80%e4%bc%9a-7/?instance_id=12958",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-01T19:02:25+09:00"
     },
     {
@@ -146,8 +67,8 @@
       "sourceName": "講談協会",
       "sourceURL": "https://kodankyokai.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%90%b4%e8%aa%bf%e4%ba%94%e5%a4%9c%e3%80%80%e9%88%b4%e6%9c%ac%e6%bc%94%e8%8a%b8%e5%a0%b4%e5%b9%b4%e6%9c%ab%e7%89%b9%e5%88%a5%e8%88%88%e8%a1%8c-2/?instance_id=13096",
       "ticketURL": "https://kodankyokai.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%90%b4%e8%aa%bf%e4%ba%94%e5%a4%9c%e3%80%80%e9%88%b4%e6%9c%ac%e6%bc%94%e8%8a%b8%e5%a0%b4%e5%b9%b4%e6%9c%ab%e7%89%b9%e5%88%a5%e8%88%88%e8%a1%8c-2/?instance_id=13096",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-01T19:02:25+09:00"
     },
     {
@@ -167,8 +88,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17830",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17830",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-09T14:58:57+09:00"
     },
     {
@@ -183,8 +104,8 @@
       "sourceName": "講談協会",
       "sourceURL": "https://kodankyokai.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e5%ba%83%e5%b0%8f%e8%b7%af%e4%ba%ad%e8%ac%9b%e8%ab%87%e4%bc%9a-131/?instance_id=12692",
       "ticketURL": "https://kodankyokai.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e5%ba%83%e5%b0%8f%e8%b7%af%e4%ba%ad%e8%ac%9b%e8%ab%87%e4%bc%9a-131/?instance_id=12692",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-01T19:02:25+09:00"
     },
     {
@@ -199,8 +120,8 @@
       "sourceName": "講談協会",
       "sourceURL": "https://kodankyokai.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%90%b4%e8%aa%bf%e4%ba%94%e5%a4%9c%e3%80%80%e9%88%b4%e6%9c%ac%e6%bc%94%e8%8a%b8%e5%a0%b4%e5%b9%b4%e6%9c%ab%e7%89%b9%e5%88%a5%e8%88%88%e8%a1%8c-3/?instance_id=13097",
       "ticketURL": "https://kodankyokai.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%90%b4%e8%aa%bf%e4%ba%94%e5%a4%9c%e3%80%80%e9%88%b4%e6%9c%ac%e6%bc%94%e8%8a%b8%e5%a0%b4%e5%b9%b4%e6%9c%ab%e7%89%b9%e5%88%a5%e8%88%88%e8%a1%8c-3/?instance_id=13097",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-01T19:02:25+09:00"
     },
     {
@@ -220,8 +141,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17782",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17782",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-24T14:25:14+09:00"
     },
     {
@@ -241,8 +162,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17784",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17784",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-24T14:25:14+09:00"
     },
     {
@@ -262,8 +183,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17791",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17791",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-27T12:43:31+09:00"
     },
     {
@@ -283,8 +204,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17807",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17807",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-03T02:01:55+09:00"
     },
     {
@@ -300,8 +221,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/997",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/997",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-07-18T07:12:17+09:00"
     },
     {
@@ -318,8 +239,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/other/play/1000",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/other/play/1000",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-08-04T07:32:13+09:00"
     },
     {
@@ -335,8 +256,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/shinbashi/play/1010",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/shinbashi/play/1010",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-10-30T10:11:41+09:00"
     },
     {
@@ -352,8 +273,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/other/play/1011",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/other/play/1011",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-10-08T10:07:39+09:00"
     },
     {
@@ -373,8 +294,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17783",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17783",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-24T14:25:14+09:00"
     },
     {
@@ -394,8 +315,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17785",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17785",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-24T14:25:14+09:00"
     },
     {
@@ -415,8 +336,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17792",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17792",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-27T12:43:31+09:00"
     },
     {
@@ -433,8 +354,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/other/play/975",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/other/play/975",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-07-12T07:13:35+09:00"
     },
     {
@@ -454,8 +375,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17788",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17788",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-26T12:42:26+09:00"
     },
     {
@@ -475,8 +396,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17831",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17831",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-09T14:58:57+09:00"
     },
     {
@@ -496,8 +417,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17808",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17808",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-03T02:01:55+09:00"
     },
     {
@@ -517,8 +438,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17789",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17789",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-26T12:42:26+09:00"
     },
     {
@@ -538,8 +459,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17823",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17823",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-08T16:12:15+09:00"
     },
     {
@@ -559,8 +480,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17809",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17809",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-03T02:01:55+09:00"
     },
     {
@@ -580,8 +501,8 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17840",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17840",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-11T19:59:55+09:00"
     },
     {
@@ -597,8 +518,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/other/play/1006",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/other/play/1006",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-08-30T08:28:21+09:00"
     },
     {
@@ -618,9 +539,30 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17851",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17851",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-16T00:33:44+09:00"
+    },
+    {
+      "id": "geikyo-jyoseki-17870",
+      "title": "お江戸上野広小路亭 二月上席 前半　2月1日〜5日",
+      "category": "yose",
+      "categoryLabel": "寄席",
+      "startAt": "2027-02-01T12:00:00+09:00",
+      "endAt": "2027-02-05T20:30:00+09:00",
+      "venueName": "お江戸上野広小路亭",
+      "area": "上野",
+      "prefecture": "東京都",
+      "performers": [
+
+      ],
+      "description": "落語芸術協会の定席スケジュール掲載情報。",
+      "sourceName": "落語芸術協会",
+      "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17870",
+      "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17870",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
+      "firstSeenAt": "2026-12-22T11:48:45+09:00"
     },
     {
       "id": "kabuki-998",
@@ -635,8 +577,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/998",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/998",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-07-18T07:12:17+09:00"
     },
     {
@@ -653,8 +595,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/other/play/956",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/other/play/956",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-06-16T14:13:33+09:00"
     },
     {
@@ -674,9 +616,30 @@
       "sourceName": "落語芸術協会",
       "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17853",
       "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17853",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-16T00:33:44+09:00"
+    },
+    {
+      "id": "geikyo-jyoseki-17873",
+      "title": "お江戸上野広小路亭 二月上席 後半　2月6日〜10日",
+      "category": "yose",
+      "categoryLabel": "寄席",
+      "startAt": "2027-02-06T12:00:00+09:00",
+      "endAt": "2027-02-10T20:30:00+09:00",
+      "venueName": "お江戸上野広小路亭",
+      "area": "上野",
+      "prefecture": "東京都",
+      "performers": [
+
+      ],
+      "description": "落語芸術協会の定席スケジュール掲載情報。",
+      "sourceName": "落語芸術協会",
+      "sourceURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17873",
+      "ticketURL": "https://www.geikyo.com/schedule/jyoseki_detail?id=17873",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
+      "firstSeenAt": "2026-12-22T11:48:45+09:00"
     },
     {
       "id": "kabuki-999",
@@ -691,8 +654,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/999",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/999",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-07-18T07:12:17+09:00"
     },
     {
@@ -708,8 +671,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/shinbashi/play/1003",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/shinbashi/play/1003",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-28T12:24:52+09:00"
     },
     {
@@ -725,8 +688,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/other/play/1002",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/other/play/1002",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-10-31T09:55:35+09:00"
     },
     {
@@ -742,8 +705,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/other/play/1013",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/other/play/1013",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-10-17T08:44:57+09:00"
     },
     {
@@ -759,8 +722,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/other/play/1012",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/other/play/1012",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-10-08T10:07:39+09:00"
     },
     {
@@ -776,8 +739,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1022",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1022",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-05T10:34:07+09:00"
     },
     {
@@ -793,8 +756,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1023",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1023",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-05T10:34:07+09:00"
     },
     {
@@ -811,8 +774,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/other/play/1007",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/other/play/1007",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-12-19T09:46:05+09:00"
     },
     {
@@ -828,8 +791,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1016",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1016",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-05T10:34:07+09:00"
     },
     {
@@ -845,8 +808,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1017",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1017",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-05T10:34:07+09:00"
     },
     {
@@ -862,8 +825,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1020",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1020",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-05T10:34:07+09:00"
     },
     {
@@ -880,8 +843,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/kyoto/play/1008",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/kyoto/play/1008",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-09-10T08:23:54+09:00"
     },
     {
@@ -897,8 +860,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1021",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1021",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-05T10:34:07+09:00"
     },
     {
@@ -914,8 +877,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1018",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1018",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-05T10:34:07+09:00"
     },
     {
@@ -931,8 +894,8 @@
       "sourceName": "歌舞伎美人",
       "sourceURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1019",
       "ticketURL": "https://www.kabuki-bito.jp/theaters/kabukiza/play/1019",
-      "lastConfirmedAt": "2026-12-21T09:35:21+09:00",
-      "fetchedAt": "2026-12-21T09:35:21+09:00",
+      "lastConfirmedAt": "2026-12-22T11:48:45+09:00",
+      "fetchedAt": "2026-12-22T11:48:45+09:00",
       "firstSeenAt": "2026-11-05T10:34:07+09:00"
     }
   ]

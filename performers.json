@@ -1,8 +1,8 @@
 {
   "sourceName": "落語協会",
   "sourceURL": "https://www.rakugo-kyokai.jp/members",
-  "fetchedAt": "2026-12-21T00:35:21+00:00",
-  "count": 305,
+  "fetchedAt": "2026-12-22T02:48:45+00:00",
+  "count": 307,
   "performers": [
     {
       "id": "11knaxeb0",
@@ -12484,7 +12484,7 @@
       "websiteURL": "https://3-g-2c.webnode.jp/",
       "profileURL": "https://www.rakugo-kyokai.jp/members/2s1wlvfkzh",
       "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/75d9c5c3bc874b3e9aa9765e23dabecb/261%E3%80%80%E4%B8%89%E9%81%8A%E4%BA%AD%E3%81%90%E3%82%93%E3%81%BE.jpeg",
-      "sourceUpdatedAt": "2026-09-05T08:34:48.124Z",
+      "sourceUpdatedAt": "2026-12-21T01:41:04.544Z",
       "sourcePublishedAt": "2023-09-06T09:31:12.708Z",
       "shortBio": "趣味：プロレス（ルーテーズ以前から現在まで）・銭湯・サウナ・水風呂めぐり\n\n新作落語（自作）、古典落語、どちらもやります。\nお客様に楽しんで頂けるように努めて参ります。\n詳しい情報はホームページをご覧下さい。",
       "careerHighlights": [
@@ -12517,6 +12517,13 @@
             "年月のみ表示"
           ],
           "content": "第37回北とぴあ若手落語家競演会　大賞"
+        },
+        {
+          "date": "2026-08-31T15:00:00.000Z",
+          "dateFormat": [
+            "年月のみ表示"
+          ],
+          "content": "第１回 大音笑杯 優勝"
         }
       ]
     },
@@ -14772,6 +14779,95 @@
       ]
     },
     {
+      "id": "mervrk1yf",
+      "displayName": "松旭斉 美智",
+      "normalizedName": "松旭斉美智",
+      "geimei": "松旭斉 美智",
+      "displayNameKana": "しょうきょくさい みち",
+      "ranks": [
+        "色物"
+      ],
+      "category": "色物",
+      "categoryPath": "/members/i",
+      "status": "active",
+      "birthDate": "1946-11-10T15:00:00.000Z",
+      "birthDateFormat": [
+        "表示しない"
+      ],
+      "birthPlace": "東京都",
+      "keyword": "松旭斉美智",
+      "profileURL": "https://www.rakugo-kyokai.jp/members/mervrk1yf",
+      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/e16297e1ebf949dea70ac1616e279d2a/%E6%9D%BE%E6%97%AD%E6%96%89%E7%BE%8E%E6%99%BA_5015.jpg",
+      "sourceUpdatedAt": "2024-02-23T03:47:58.516Z",
+      "sourcePublishedAt": "2023-09-08T08:24:54.302Z",
+      "shortBio": "お客様に喜んでいただける芸を勉強していきたいと思います。",
+      "careerHighlights": [
+        {
+          "date": "1960-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "松旭斎良子の内弟子として修行"
+        },
+        {
+          "date": "1962-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "松旭斎美智で独立"
+        },
+        {
+          "date": "1966-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "二代目天勝師と南米ブラジルに1年間巡業"
+        },
+        {
+          "date": "1968-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "松旭斎幸子とコンビ結成"
+        },
+        {
+          "date": "1978-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "世界マジック大会に松旭斎美智・幸子・美登で\n日本代表として出演"
+        },
+        {
+          "date": "1980-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "日本奇術協会理事就任"
+        },
+        {
+          "date": "1986-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "日本奇術協会副会長就任"
+        },
+        {
+          "date": "1987-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "コンビ解消、弟子と共に国内外で活躍"
+        },
+        {
+          "date": "1991-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "落語協会に入会する"
+        }
+      ]
+    },
+    {
       "id": "yz7n0fkms",
       "displayName": "三増 紋之助",
       "normalizedName": "三増紋之助",
@@ -14850,6 +14946,51 @@
       "sourceUpdatedAt": "2024-03-15T07:01:56.325Z",
       "sourcePublishedAt": "2023-09-08T08:25:00.347Z",
       "shortBio": "「みどりのおばさん」の芸名でコンビを組み、デビューする。 94年独立「じゅんこと金魚」で活動を始めるが、95年落語協会に加盟を契機に本格的な 漫才師をめざして「にゃん子と金魚」に改名。 浜っ子で「女優」に固執する“にゃん子”と道産子で生活力がとりえの“金魚”がそれぞれ 対照的な視点で世相をおもしろ、おかしく揶揄していく漫才を得意とする。 また、一着のウェディングドレスを上下半分に分け、二人分の舞台衣装に作り替えて いるが、それが舞台をより一層華やかなものにしている。 とにかく元気でパワーあふれる舞台は、強烈な印象を観客に与える。 漫才のほか、女優、歌手、タレント、司会と幅広くカバーする。"
+    },
+    {
+      "id": "roxl9c8ps",
+      "displayName": "翁家 勝丸",
+      "normalizedName": "翁家勝丸",
+      "geimei": "勝丸",
+      "teigo": "翁家",
+      "displayNameKana": "おきなや かつまる",
+      "realName": "沼田 幸作",
+      "realNameKana": "ぬまた こうさく",
+      "ranks": [
+        "色物"
+      ],
+      "category": "色物",
+      "categoryPath": "/members/i",
+      "status": "active",
+      "birthDate": "1975-05-22T15:00:00.000Z",
+      "birthDateFormat": [
+        "全て表示"
+      ],
+      "birthPlace": "東京都武蔵野市",
+      "debayashi": "じんじろ",
+      "crest": "丸に井桁",
+      "keyword": "翁家勝丸",
+      "websiteURL": "https://okinaya-katsumaru.com",
+      "profileURL": "https://www.rakugo-kyokai.jp/members/roxl9c8ps",
+      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/2af78d1ab587403b81b36975e02fae98/%E7%BF%81%E5%AE%B6%E5%8B%9D%E4%B8%B8_4001.jpg",
+      "sourceUpdatedAt": "2026-04-02T05:01:13.985Z",
+      "sourcePublishedAt": "2023-09-08T08:25:01.228Z",
+      "careerHighlights": [
+        {
+          "date": "1994-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "翁家勝之助に入門　芸名「勝丸」\n落語協会にて前座修業開始"
+        },
+        {
+          "date": "1995-12-31T15:00:00.000Z",
+          "dateFormat": [
+            "年のみ表示"
+          ],
+          "content": "前座修業修了"
+        }
+      ]
     },
     {
       "id": "jbpp95ciy9",
