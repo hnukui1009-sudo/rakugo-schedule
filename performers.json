@@ -1,8 +1,8 @@
 {
   "sourceName": "落語協会",
   "sourceURL": "https://www.rakugo-kyokai.jp/members",
-  "fetchedAt": "2026-12-27T01:00:11+00:00",
-  "count": 307,
+  "fetchedAt": "2026-12-28T01:28:15+00:00",
+  "count": 302,
   "performers": [
     {
       "id": "11knaxeb0",
@@ -10623,72 +10623,6 @@
       ]
     },
     {
-      "id": "rqj493v9tx8",
-      "displayName": "古今亭 志ん橋",
-      "normalizedName": "古今亭志ん橋",
-      "geimei": "志ん橋",
-      "teigo": "古今亭",
-      "displayNameKana": "ここんてい しんきょう",
-      "realName": "深山 景介",
-      "realNameKana": "みやま けいすけ",
-      "ranks": [
-        "真打"
-      ],
-      "category": "真打",
-      "categoryPath": "/members",
-      "status": "active",
-      "birthDate": "1984-10-01T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "千葉県柏市",
-      "debayashi": "大拍子",
-      "crest": "鬼蔦",
-      "keyword": "古今亭志ん松　古今亭志ん橋",
-      "websiteURL": "https://shinmatsublog.com/",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/rqj493v9tx8",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/7d8b9ab279b54c2a9bdecc0297ab2af4/%E4%B8%83%E4%BB%A3%E7%9B%AE%E5%BF%97%E3%82%93%E6%A9%8B%EF%BC%88HP%E7%94%A8%EF%BC%89.jpg",
-      "sourceUpdatedAt": "2026-10-25T06:55:41.396Z",
-      "sourcePublishedAt": "2023-09-06T09:30:02.862Z",
-      "careerHighlights": [
-        {
-          "date": "2009-03-31T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "六代目古今亭志ん橋に入門"
-        },
-        {
-          "date": "2009-10-31T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "前座となる　前座名「きょう介」"
-        },
-        {
-          "date": "2014-06-10T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "二ツ目昇進　「志ん松」と改名"
-        },
-        {
-          "date": "2022-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "志ん橋死去に伴い、三代目志ん丸門下となる"
-        },
-        {
-          "date": "2024-09-20T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "真打昇進　七代目「志ん橋」を襲名"
-        }
-      ]
-    },
-    {
       "id": "b9oylk3s7c",
       "displayName": "林家 木久彦",
       "normalizedName": "林家木久彦",
@@ -12280,57 +12214,6 @@
       ]
     },
     {
-      "id": "g0cu48qrxj",
-      "displayName": "柳亭 市次郎",
-      "normalizedName": "柳亭市次郎",
-      "geimei": "市次郎",
-      "teigo": "柳亭",
-      "displayNameKana": "りゅうてい いちじろう",
-      "realName": "杉山 駿一",
-      "realNameKana": "すぎやま しゅんいち",
-      "ranks": [
-        "二ツ目"
-      ],
-      "category": "二ツ目",
-      "categoryPath": "/members/f",
-      "status": "active",
-      "birthDate": "1987-12-05T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "愛知県岡崎市",
-      "debayashi": "さくら音頭",
-      "crest": "丸に花菱",
-      "keyword": "柳亭市次郎",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/g0cu48qrxj",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/ff1f9395d73244bc8edb8d9e121426e5/258%E3%80%80%E6%9F%B3%E4%BA%AD%E5%B8%82%E6%AC%A1%E9%83%8E.jpg",
-      "sourceUpdatedAt": "2024-10-30T07:34:15.646Z",
-      "sourcePublishedAt": "2023-09-05T12:53:52.137Z",
-      "careerHighlights": [
-        {
-          "date": "2015-02-08T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "柳亭市馬に入門"
-        },
-        {
-          "date": "2016-03-31T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "前座となる　前座名「市朗」"
-        },
-        {
-          "date": "2020-02-10T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "二ツ目昇進　「市次郎」と改名"
-        }
-      ]
-    },
-    {
       "id": "fi3ysp0b0",
       "displayName": "春風亭 朝枝",
       "normalizedName": "春風亭朝枝",
@@ -12790,67 +12673,6 @@
             "全て表示"
           ],
           "content": "二ツ目昇進"
-        }
-      ]
-    },
-    {
-      "id": "mn0234d61l4",
-      "displayName": "三遊亭 歌彦",
-      "normalizedName": "三遊亭歌彦",
-      "geimei": "歌彦",
-      "teigo": "三遊亭",
-      "displayNameKana": "さんゆうてい うたひこ",
-      "realName": "原田 仁樹",
-      "realNameKana": "はらだ にき",
-      "ranks": [
-        "二ツ目"
-      ],
-      "category": "二ツ目",
-      "categoryPath": "/members/f",
-      "status": "active",
-      "birthDate": "1994-04-18T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "高知県",
-      "debayashi": "しばてん音頭",
-      "crest": "片喰",
-      "keyword": "三遊亭歌彦",
-      "websiteURL": "https://utahiko-3yutei.com/",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/mn0234d61l4",
-      "photoURL": "https://images.microcms-assets.io/assets/0a8b1dbfe0274d56a9d911b8f46e75c9/8a316c4eb09040a1a1c59056aed636a6/268%E3%80%80%E4%B8%89%E9%81%8A%E4%BA%AD%E6%AD%8C%E5%BD%A6.jpg",
-      "sourceUpdatedAt": "2026-10-08T04:32:28.049Z",
-      "sourcePublishedAt": "2023-09-06T09:31:19.328Z",
-      "careerHighlights": [
-        {
-          "date": "2017-02-28T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "三遊亭歌奴に入門"
-        },
-        {
-          "date": "2018-01-20T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "前座となる　前座名「歌つを」"
-        },
-        {
-          "date": "2021-02-28T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "二ツ目昇進　「歌彦」と改名"
-        }
-      ],
-      "prizeHighlights": [
-        {
-          "date": "2026-09-30T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "第四回水戸みやぎん寄席席亭賞"
         }
       ]
     },
@@ -16969,35 +16791,6 @@
       "sourcePublishedAt": "2023-09-05T10:18:20.217Z"
     },
     {
-      "id": "v2b4ejw1ly",
-      "displayName": "千葉 しん",
-      "normalizedName": "千葉しん",
-      "geimei": "千葉 しん",
-      "displayNameKana": "ちば しん",
-      "ranks": [
-        "お囃子"
-      ],
-      "category": "お囃子",
-      "categoryPath": "/members/o",
-      "status": "active",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "keyword": "千葉しん",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/v2b4ejw1ly",
-      "sourceUpdatedAt": "2024-02-23T03:51:22.506Z",
-      "sourcePublishedAt": "2023-09-05T10:23:25.142Z",
-      "careerHighlights": [
-        {
-          "date": "2001-03-31T15:00:00.000Z",
-          "dateFormat": [
-            "全て表示"
-          ],
-          "content": "落語協会入会"
-        }
-      ]
-    },
-    {
       "id": "krs92vdb9e",
       "displayName": "松尾 あさ",
       "normalizedName": "松尾あさ",
@@ -20905,72 +20698,6 @@
             "年月のみ表示"
           ],
           "content": "名誉都民に認定"
-        }
-      ]
-    },
-    {
-      "id": "yr3gghaqx",
-      "displayName": "古今亭 志ん朝",
-      "normalizedName": "古今亭志ん朝",
-      "geimei": "志ん朝",
-      "teigo": "古今亭",
-      "displayNameKana": "ここんてい しんちょう",
-      "realName": "美濃部強次",
-      "realNameKana": "みのべきょうじ",
-      "ranks": [
-        "物故者"
-      ],
-      "category": "物故者",
-      "categoryPath": "/members/b",
-      "status": "deceased",
-      "birthDate": "1938-03-09T15:00:00.000Z",
-      "birthDateFormat": [
-        "全て表示"
-      ],
-      "birthPlace": "東京都駒込",
-      "debayashi": "老松",
-      "crest": "鬼づた",
-      "keyword": "古今亭志ん朝",
-      "profileURL": "https://www.rakugo-kyokai.jp/members/yr3gghaqx",
-      "sourceUpdatedAt": "2024-02-23T03:53:52.982Z",
-      "sourcePublishedAt": "2024-01-20T11:27:17.278Z",
-      "careerHighlights": [
-        {
-          "date": "1957-01-31T15:00:00.000Z",
-          "dateFormat": [
-            "年月のみ表示"
-          ],
-          "content": "父、五代目古今亭志ん生に入門　前座名「朝太」"
-        },
-        {
-          "date": "1958-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "二ツ目昇進"
-        },
-        {
-          "date": "1961-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "真打昇進　三代目「古今亭志ん朝」を襲名"
-        },
-        {
-          "date": "1995-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "落語協会副会長に就任\n後進の育成に力を注ぐ"
-        }
-      ],
-      "prizeHighlights": [
-        {
-          "date": "1970-12-31T15:00:00.000Z",
-          "dateFormat": [
-            "年のみ表示"
-          ],
-          "content": "芸術選奨文部大臣新人賞"
         }
       ]
     },
